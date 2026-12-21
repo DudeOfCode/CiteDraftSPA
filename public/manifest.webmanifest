@@ -1,0 +1,11 @@
+{
+  "name": "CiteCraft Offline",
+  "short_name": "CiteCraft",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f2ea",
+  "theme_color": "#f6f2ea",
+  "description": "Identify, inspect and convert academic references entirely on your device.",
+  "icons": []
+}
